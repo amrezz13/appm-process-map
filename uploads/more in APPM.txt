@@ -1,0 +1,27 @@
+ok I will give you the scenarios and stories organize it  we will use now make it's design , we APPM onboarding member states and when we onboarding memberstates we add the aggrement between APPM and Member state so in hirarechal design the member states will be under the appm next level , in the futer if member state wnat to expand through the appm it can add many levels but appm consider only the member state level 
+we add items as APPM and we add items in departments  drugs, supplies labs  and adding it's specifcations we can add more specficatons 
+in drugs Main group — therapeutic area
+Sub-group — class within the group
+Medical form — active compound family
+Dosage form — tablet · capsule · syrup
+Packing form — blister · bottle · ampoule
+in the labs Test group — family of test serve
+Devices EQUIPMENT
+evice department — clinical area
+Device type — class of equipment
+Supplies
+Supply_type 
+catalogues is how we manage items , items may be add in one or more catalogue, like supply catalogue itemsthat ready to supply planning catogue items we plan for and so , and catalogue is managed we can open catalogue for specific meber state according to their needs and hidden from others that doesnt' need it 
+
+items have prices which is price lists 
+how prices is determined ? through companies 
+
+companies we can add companies to access portal and these companies is the vendors.
+when I make a framework aggremetn with a vendor or contract to supply me with items  I can then add it to price list of these items and then the vendor can see this item only and purchase orders will be sent to him. items can be enable and disabled also the pricelist can be disabled and enabled depend on the time of contract 
+
+
+member state can create requests by exploring the items published in catlogues for then 
+it can make internal approve and  financial approve - dpending on the available budget- but how we knew the budget ? by adding the financial accounts of entities they can share what need to share from balance , first APPM add master account for each member state and as member state knew it's sub financial account they can add subfinaincial accounts and budget they deal with it which may be debit and crideit  - note that the budget affected when they receiving good so the cost of the shippments will be subbed from the balance , 
+back to the request after they upload the request then they can up the request to the APPM 
+and in this case if it's part of countinus supply APPM can direct Purchase order to the vendor 
+and if not maybe APPM use this to create  contracts direct contract between the member state and the vendor , or any other parts 
